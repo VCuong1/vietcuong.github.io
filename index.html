@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, I'm Cuong</title>
+  <meta name="description" content="Portfolio of Trần Việt Cường — Cybersecurity Student, Vietnam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>">
+  <meta property="og:title" content="Trần Việt Cường — Cybersecurity Portfolio" />
+  <meta property="og:description" content="Cybersecurity Student. Tech Stack: Python, C++, PHP, JS. Tools: Burp Suite, Nmap, Wireshark..." />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <!-- Background grid + glow cursor -->
+  <div class="bg-grid"></div>
+  <div id="cursor-glow"></div>
+
+  <header class="container py-24">
+    <nav class="nav">
+      <img src="./assets/img/gif.gif" alt="Description" width="100" style="border-radius: 50%;">
+      <div class="nav-links">
+        <a href="#about" class="link btn-nav">About</a>
+        <a href="#skills" class="link btn-nav">Skills</a>
+        <a href="#projects" class="link btn-nav">Projects</a>
+        <a href="#contact" class="link btn-nav">Contact</a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero reveal">
+      <div class="hero-text">
+        <h1 class="hover-glow">Trần Việt Cường</h1>
+        <p class="subtitle"><span id="typewriter"></span></p>
+        <p class="meta">
+          <span class="badge">🇻🇳 Vietnam</span>
+          <span class="dot">•</span>
+          <span class="badge">Age <span id="age"></span></span>
+          <span class="dot">•</span>
+          <span class="badge">Cyber Security</span>
+        </p>
+        <div class="cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Connect</a>
+        </div>
+        <div class="social">
+          <a class="social-link" href="https://github.com/VCuong1" target="_blank" rel="noopener">GitHub</a>
+          <a class="social-link" href="https://tryhackme.com/p/Cuong.Vn" target="_blank" rel="noopener">TryHackMe</a>
+          <a class="social-link" href="https://www.facebook.com/khongnenrip.face" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+
+      <div class="hero-card tilt hover-glow">
+        <div class="card-content">
+          <div class="matrix">
+            <!-- Decorative "code rain" look -->
+            <span>QWxvbmU=</span><span>nmap -A</span><span>HTTP/1.1 200</span><span>SQLi</span><span>XSS</span><span>Wireshark</span><span>Burp</span>
+          </div>
+          <div class="swords"></div>
+                    <p class="quote">"Think like an attacker to defend better."</p>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section reveal">
+      <h2 class="section-title hover-glow">About</h2>
+      <p class="text-lg">
+        I am a Cybersecurity student passionate about vulnerability exploitation and building secure web systems.
+        My programming foundation includes <b>Python</b>, <b>C++</b>, <b>PHP</b>, <b>JavaScript</b>; proficient with tools like
+        <b>Burp Suite</b>, <b>Nmap</b>, <b>Wireshark</b>, etc.
+      </p>
+      <ul class="highlights">
+        <li class="hi-card tilt">Red/Blue mindset: Understanding attackers to design better defenses.</li>
+        <li class="hi-card tilt">Prioritizing security-by-design principles.</li>
+        <li class="hi-card tilt">Regular CTF/THM practice to keep skills sharp.</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2 class="section-title hover-glow">Skills</h2>
+      <div class="skill-groups">
+        <div class="card tilt">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">C++</span>
+            <span class="chip">PHP</span>
+            <span class="chip">JavaScript</span>
+          </div>
+        </div>
+        <div class="card tilt">
+          <h3>Tools</h3>
+          <div class="chips">
+            <span class="chip">Burp Suite</span>
+            <span class="chip">Nmap</span>
+            <span class="chip">Wireshark</span>
+            <span class="chip">OWASP ZAP</span>
+          </div>
+        </div>
+        <div class="card tilt">
+          <h3>Web & Security</h3>
+          <div class="chips">
+            <span class="chip">OWASP Top 10</span>
+            <span class="chip">Secure Coding</span>
+            <span class="chip">AuthN/AuthZ</span>
+            <span class="chip">HTTPS/TLS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2 class="section-title hover-glow">Featured Projects</h2>
+      <div class="projects">
+        <article class="project card hover-border">
+          <div class="project-shine"></div>
+          <div class="project-content">
+            <header>
+              <h3>Vulnerability Lab</h3>
+              <p class="muted">A small web environment containing vulnerabilities (SQLi/XSS) for internal pentest practice.</p>
+            </header>
+            <ul class="tags">
+              <li>PHP</li><li>JS</li><li>Docker</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-ghost" href="https://github.com/VCuong1" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card hover-border">
+          <div class="project-shine"></div>
+          <div class="project-content">
+            <header>
+              <h3>Secure Notes</h3>
+              <p class="muted">End-to-end encrypted note-taking app with focus on threat modeling process.</p>
+            </header>
+            <ul class="tags">
+              <li>Python</li><li>Flask</li><li>Crypto</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-ghost" href="https://github.com/VCuong1" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card hover-border">
+          <div class="project-shine"></div>
+          <div class="project-content">
+            <header>
+              <h3>Recon Toolkit</h3>
+              <p class="muted">Automated script for subdomain enumeration, information gathering, and report generation.</p>
+            </header>
+            <ul class="tags">
+              <li>Bash</li><li>Python</li><li>Nmap</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-ghost" href="https://github.com/VCuong1" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2 class="section-title hover-glow">Contact</h2>
+      <div class="contact card tilt">
+        <p class="muted">You can find me at:</p>
+        <ul class="contact-list">
+          <li><span class="label">Email:</span> <a class="link" href="mailto:tranvietc41@gmail.com">tranvietc41@gmail.com</a></li>
+          <li><span class="label">GitHub:</span> <a class="link" target="_blank" rel="noopener" href="https://github.com/VCuong1">github.com/VCuong1</a></li>
+          <li><span class="label">TryHackMe:</span> <a class="link" target="_blank" rel="noopener" href="https://tryhackme.com/p/Cuong.Vn">tryhackme.com/p/Cuong.Vn</a></li>
+          <li><span class="label">Facebook:</span> <a class="link" target="_blank" rel="noopener" href="https://www.facebook.com/khongnenrip.face">facebook.com/khongnenrip.face</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-16">
+    <p class="muted small">© <span id="year"></span> Cường — Built with passion for security.</p>
+  </footer>
+
+  <a href="#" id="back-to-top" class="back-to-top" title="Back to top">↑</a>
+
+  <script>
+    window.__BIRTH_YEAR__ = 2005;
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
